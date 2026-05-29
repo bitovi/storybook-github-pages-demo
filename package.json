@@ -7,7 +7,7 @@
     "build-storybook": "storybook build -o dist/storybook"
   },
   "dependencies": {
-    "@astrojs/cloudflare": "^3.1.0",
+    "@astrojs/cloudflare": "^13.1.10",
     "@astrojs/vue": "^1.2.0",
     "astro": "^1.5.1",
     "vue": "^3.2.41"
