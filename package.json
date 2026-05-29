@@ -8,8 +8,8 @@
   },
   "dependencies": {
     "@astrojs/cloudflare": "^3.1.0",
-    "@astrojs/vue": "^1.2.0",
-    "astro": "^1.5.1",
+    "@astrojs/vue": "^6.0.1",
+    "astro": "^6.4.2",
     "vue": "^3.2.41"
   },
   "devDependencies": {
@@ -19,11 +19,11 @@
     "@storybook/addon-links": "^7.0.0-alpha.42",
     "@storybook/testing-library": "^0.0.13",
     "@storybook/vue3": "^7.0.0-alpha.42",
-    "@storybook/vue3-vite": "^7.0.0-alpha.42",
+    "@storybook/vue3-vite": "^10.4.1",
     "@unocss/preset-uno": "^0.45.30",
     "babel-loader": "^8.2.5",
     "storybook": "^7.0.0-alpha.42",
-    "unocss": "^0.45.30",
+    "unocss": "^66.7.0",
     "vue-loader": "^17.0.0",
     "wrangler": "^2.1.12"
   }
