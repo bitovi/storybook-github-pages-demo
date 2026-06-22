@@ -13,7 +13,7 @@
     "vue": "^3.2.41"
   },
   "devDependencies": {
-    "@babel/core": "^7.19.3",
+    "@babel/core": "^7.29.6",
     "@storybook/addon-essentials": "^7.0.0-alpha.42",
     "@storybook/addon-interactions": "^7.0.0-alpha.42",
     "@storybook/addon-links": "^7.0.0-alpha.42",
