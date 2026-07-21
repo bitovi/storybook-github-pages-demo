@@ -9,7 +9,7 @@
   "dependencies": {
     "@astrojs/cloudflare": "^3.1.0",
     "@astrojs/vue": "^1.2.0",
-    "astro": "^1.5.1",
+    "astro": "^7.1.0",
     "vue": "^3.2.41"
   },
   "devDependencies": {
