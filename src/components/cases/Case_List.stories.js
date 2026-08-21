@@ -22,3 +22,9 @@ Default.args = {
     { number: 100618, title: 'Dashboard widgets overlap on smaller laptops' },
   ],
 };
+
+export const Filtered = Template.bind({});
+Filtered.args = {
+  ...Default.args,
+  initialSearch: '1004',
+};

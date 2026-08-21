@@ -6,11 +6,14 @@ export interface CaseItem {
   title: string
 }
 
-const props = defineProps<{
+const props = withDefaults(defineProps<{
   cases: CaseItem[]
-}>()
+  initialSearch?: string
+}>(), {
+  initialSearch: '',
+})
 
-const search = ref('')
+const search = ref(props.initialSearch)
 
 const filteredCases = computed(() => {
   const query = search.value.trim().toLowerCase()
